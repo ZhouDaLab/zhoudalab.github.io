@@ -50,7 +50,7 @@ Email：zhouda@xmu.edu.cn
 
 ### Research Funding 
 - 2026/06 - 2028/06, **Fuzhou-Xiamen-Quanzhou National Independent Innovation Demonstration Zone: Large Model-Driven Supply Chain Vertical Agent Collaborative Innovation Platform Project**（福厦泉国家自主创新示范区基于大模型驱动的供应链垂直智能体协同创新平台项目）, PI.
-- 2026/05 - 2026/12, **Multimodal Transport Container Ocean Freight Rate Forecasting Model Algorithm**（多式联运集装箱海运运价预测模型算法）, PI.
+- 2026/05 - 2026/12, **Multimodal Transport Container Ocean Freight Rate Forecasting Model Algorithm**（多式联运集装箱海运运价预测模型算法）, co-PI.
 - 2025/06 - 2026/05, **SGFJ Project** (国网福建省电力有限公司横向项目)，PI. 
 - 2025/01 - 2028/12, **NSFC Project** (国家自然科学基金面上项目)，PI.
 - 2024/06 - 2025/04, **SGFJ Project** (国网福建省电力有限公司横向项目)，PI. 
