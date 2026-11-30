@@ -8,7 +8,7 @@ permalink: /news/
 
 ### 2026年
 
-- 课题组周达老师、谭梦凡、孟蕊参加福建省生物数学学会2026年度学术年会。
+- 课题组周达老师、谭梦凡同学、孟蕊同学参加福建省生物数学学会2026年度学术年会。
 - 周达老师参加在韩国釜山举行的ICBBS会议。
 - 课题组主办2026年“定量生物学：数学建模与统计推断”学术研讨会。
 - 课题组与胡政老师、胡杰老师合作论文《scPhyloGRN : gene regulatory network inference guided by lineage topology in single-cell developmental data》被Bioinformatics接收。
